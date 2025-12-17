@@ -26,6 +26,8 @@ data/
 # Temporary
 *.tmp
 *.log
+
+# Windows null device file
 nul
 
 # Claude settings (local)
