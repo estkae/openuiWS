@@ -1,0 +1,77 @@
+{
+	"folders": [
+		{
+			"name": "openuiWS",
+			"path": "."
+		},
+		{
+			"name": "openUI_Frontend",
+			"path": "../openUI_Frontend"
+		},
+		{
+			"name": "openui",
+			"path": "../openui"
+		},
+		{
+			"name": "graphrag-toolkit",
+			"path": "../../source/repos/graphrag-toolkit"
+		},
+		{
+			"name": "RAG-Use-cases",
+			"path": "../RAG-Use-cases"
+		},
+		{
+			"name": "M-Files",
+			"path": "../../../../source/repos/M-Files"
+		},
+		{
+			"name": "train-tiny-llm",
+			"path": "../../LLM-Model/train-tiny-llm"
+		},
+		{
+			"name": "server",
+			"path": "../../../../source/repos/server"
+		},
+		{
+			"name": "LFM-Liquid-AI-Liquid-Foundation-Models",
+			"path": "../../../../source/repos/LFM-Liquid-AI-Liquid-Foundation-Models"
+		},
+		{
+			"name": "gemini_multipdf_chat",
+			"path": "../../../../source/repos/gemini_multipdf_chat"
+		},
+		{
+			"name": "finance",
+			"path": "../../../../source/repos/finance"
+		},
+		{
+			"name": "ai-doc-assistant",
+			"path": "../../../../source/repos/ai-doc-assistant"
+		},
+		{
+			"name": "workflow",
+			"path": "../../../../source/repos/workflow"
+		},
+		{
+			"name": "cybersecurity",
+			"path": "../../../../source/repos/cybersecurity"
+		},
+		{
+			"name": "Knowledgedb",
+			"path": "../../../../source/repos/Knowledgedb"
+		},
+		{
+			"path": "../../source/repos/TasteConnect"
+		},
+		{
+			"path": "../../source/repos/leap-PSW"
+		},
+		{
+			"name": "remote-mcp-server",
+			"path": "../../source/repos/remote-mcp-server"
+		},
+		{
+			"path": "../../source/repos/Claude-webapp"
+		}
+	]
+}
